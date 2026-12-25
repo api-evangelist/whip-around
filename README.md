@@ -64,5 +64,152 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Whip Around is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Whip Around is a fleet management software company whose integrated platform simplifies driver vehicle inspection reports (DVIRs), vehicle inspections, defect tracking, maintenance and work orders, giving fleet operators real-time data in a single place through a web dashboard and mobile app. It publishes a public RESTful API (v4, with an older v2.0) documented on its ReadMe developer hub for integrating inspections, assets, drivers, defects and work orders with third-party and internal systems.
+
+**Areas:** Company · Fleet Management · Vehicle Inspections · DVIR · Fleet Maintenance · Transportation · Mobile Apps
+
+## Whip Around on APIs.io
+
+Everything profiled for Whip Around is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/whip-around/](https://apis.io/providers/whip-around/)** — or go straight to one of the APIs or properties below.
+
+### APIs (21)
+
+- [Whip Around Assets API](https://apis.io/apis/whip-around/whip-around-assets-api/) — Endpoints for managing assets
+- [Whip Around Authorization API](https://apis.io/apis/whip-around/whip-around-authorization-api/) — The Authorization API from Whip Around, for authorization.
+- [Whip Around Businesses API](https://apis.io/apis/whip-around/whip-around-businesses-api/) — The Businesses API from Whip Around, for businesses.
+- [Whip Around Custom Fields API](https://apis.io/apis/whip-around/whip-around-custom-fields-api/) — The Custom Fields API from Whip Around, for custom fields.
+- [Whip Around Defects API](https://apis.io/apis/whip-around/whip-around-defects-api/) — The Defects API from Whip Around, for defects.
+- [Whip Around Drivers API](https://apis.io/apis/whip-around/whip-around-drivers-api/) — Endpoints for managing drivers
+- [Whip Around Forms API](https://apis.io/apis/whip-around/whip-around-forms-api/) — Endpoints for reading forms
+- [Whip Around Fuel API](https://apis.io/apis/whip-around/whip-around-fuel-api/) — The Fuel API from Whip Around, for fuel.
+- [Whip Around Inspections API](https://apis.io/apis/whip-around/whip-around-inspections-api/) — The Inspections API from Whip Around, for inspections.
+- [Whip Around Integrations API](https://apis.io/apis/whip-around/whip-around-integrations-api/) — The Integrations API from Whip Around, for integrations.
+- [Whip Around Inventory API](https://apis.io/apis/whip-around/whip-around-inventory-api/) — Endpoints for managing inventory
+- [Whip Around QCI inspections API](https://apis.io/apis/whip-around/whip-around-qci-inspections-api/) — The QCI inspections API from Whip Around, for qci inspections.
+- [Whip Around Reports API](https://apis.io/apis/whip-around/whip-around-reports-api/) — The Reports API from Whip Around, for reports.
+- [Whip Around Reseller API](https://apis.io/apis/whip-around/whip-around-reseller-api/) — Endpoints for reseller operations
+- [Whip Around Services API](https://apis.io/apis/whip-around/whip-around-services-api/) — The Services API from Whip Around, for services.
+- [Whip Around Teams API](https://apis.io/apis/whip-around/whip-around-teams-api/) — Endpoints for listing teams
+- [Whip Around Telematics API](https://apis.io/apis/whip-around/whip-around-telematics-api/) — The Telematics API from Whip Around, for telematics.
+- [Whip Around Users API](https://apis.io/apis/whip-around/whip-around-users-api/) — Endpoints for managing users
+- [Whip Around Vehicles API](https://apis.io/apis/whip-around/whip-around-vehicles-api/) — The Vehicles API from Whip Around, for vehicles.
+- [Whip Around Vendors API](https://apis.io/apis/whip-around/whip-around-vendors-api/) — The Vendors API from Whip Around, for vendors.
+- [Whip Around Work Orders API](https://apis.io/apis/whip-around/whip-around-work-orders-api/) — The Work Orders API from Whip Around, for work orders.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Whip Around Agentic Access](https://apis.io/agentic-access/whip-around/whip-around-agentic-access/)
+
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Whip Around Api Documentation Api Overlay](https://apis.io/overlays/whip-around/whip-around-api-documentation-api-overlay/)
+- [Whip Around Public Api Overlay](https://apis.io/overlays/whip-around/whip-around-public-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Whip Around API Rules](https://apis.io/rules/whip-around/whip-around-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Whip Around Authentication](https://apis.io/security/whip-around/whip-around-authentication/)
+- [Whip Around Domain Security](https://apis.io/security/whip-around/whip-around-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Whip Around Plans Pricing](https://apis.io/plans/whip-around/whip-around-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Whip Around Rate Limits](https://apis.io/rate-limits/whip-around/whip-around-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://whiparound.com/)
+- [Documentation](https://help.whiparound.com/en/articles/7208193-how-to-use-the-whip-around-restful-api)
+- [Getting started](https://help.whiparound.com/en/articles/6805196-whip-around-quick-start-platform-guide-for-admin-managers)
+- [API reference](https://api.whip-around.com/api-docs/public)
+- [Pricing](https://whiparound.com/pricing)
+- [Sign up](https://whiparound.com/schedule-a-demo/)
+- [Support](https://help.whiparound.com/en/)
+- [Blog](https://whiparound.com/blog/)
+- [Trust centre](https://trust.whiparound.com/)
+- [Terms of service](https://whiparound.com/terms/)
+- [Privacy policy](https://whiparound.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 60.6** — strong · rubric 0.30.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 45.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 65.5 |
+
+**Agent readiness 41.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/whip-around/](https://apis.io/providers/whip-around/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Whip Around: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/whip-around/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
